@@ -1,0 +1,12 @@
+[package]
+name = "rpl-patterns"
+version = "0.1.0"
+edition = "2024"
+description = "Official RPL pattern collection"
+license = "MPL-2.0"
+
+[package.metadata.rpl]
+path = ["patterns"]
+
+[package.metadata.rpl.groups]
+all = ["."]
